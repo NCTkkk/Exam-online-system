@@ -26,6 +26,7 @@ import ActivityLog from "./pages/Setting/ActivityLog";
 import UISettings from "./pages/Setting/UISettings";
 import ActivityLogTeacher from "./pages/Setting/ActivityLogTeacher";
 import TrophyRoad from "./pages/TrophyRoad";
+import ReactLearning from "./components/layout/ReactLearning";
 
 const MainLayout = ({ children }) => (
   <div className="min-h-screen flex flex-col bg-slate-50/50">
@@ -42,6 +43,8 @@ function App() {
         <Routes>
           {/* TRANG RIÊNG BIỆT: Không có Navbar & Footer */}
           <Route path="/design-lab" element={<LogoDesignLab />} />
+
+          <Route path="/react-learning" element={<ReactLearning />} />
 
           {/* CÁC TRANG CÒN LẠI: Có đầy đủ Navbar & Footer */}
           <Route

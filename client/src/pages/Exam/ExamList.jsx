@@ -108,13 +108,13 @@ const ExamList = () => {
           </motion.div>
 
           {/* Nhóm tìm kiếm và lọc nâng cao */}
-          <div className="bg-white/70 backdrop-blur-md p-4 rounded-3xl shadow-sm mb-8 border border-white space-y-3">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="bg-white p-5 rounded-3xl shadow-md hover:shadow-lg border border-slate-200/80 mb-8 transition-all duration-300 space-y-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
               {/* 1. Lọc Môn Học */}
               <div className="relative group">
                 <HiOutlineFilter
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
-                  size={16}
+                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-500 group-focus-within:scale-110 transition-transform duration-200"
+                  size={18}
                 />
                 <input
                   type="text"
@@ -124,15 +124,15 @@ const ExamList = () => {
                     setSubjectSearch(e.target.value);
                     jump(1);
                   }}
-                  className="w-full pl-9 pr-3 py-2 bg-white border border-slate-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all font-semibold text-slate-600 placeholder:text-slate-300 text-xs"
+                  className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 focus:bg-white transition-all font-semibold text-slate-700 placeholder:text-slate-400 text-xs shadow-inner focus:shadow-none"
                 />
               </div>
 
-              {/* 2. Lọc Tên Giáo Viên - ĐÃ FIX LỖI NHẬP LIỆU */}
+              {/* 2. Lọc Tên Giáo Viên */}
               <div className="relative group">
                 <HiOutlineUser
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
-                  size={16}
+                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-500 group-focus-within:scale-110 transition-transform duration-200"
+                  size={18}
                 />
                 <input
                   type="text"
@@ -142,15 +142,15 @@ const ExamList = () => {
                     setAuthorSearch(e.target.value);
                     jump(1);
                   }}
-                  className="w-full pl-9 pr-3 py-2 bg-white border border-slate-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all font-semibold text-slate-600 placeholder:text-slate-300 text-xs"
+                  className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 focus:bg-white transition-all font-semibold text-slate-700 placeholder:text-slate-400 text-xs shadow-inner focus:shadow-none"
                 />
               </div>
 
               {/* 3. Tìm Tên Đề Thi */}
               <div className="relative group">
                 <HiOutlineSearch
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
-                  size={16}
+                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-500 group-focus-within:scale-110 transition-transform duration-200"
+                  size={18}
                 />
                 <input
                   type="text"
@@ -160,15 +160,15 @@ const ExamList = () => {
                     setSearchTerm(e.target.value);
                     jump(1);
                   }}
-                  className="w-full pl-9 pr-3 py-2 bg-white border border-slate-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all font-semibold text-slate-600 placeholder:text-slate-300 text-xs"
+                  className="w-full pl-10 pr-3.5 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 focus:bg-white transition-all font-semibold text-slate-700 placeholder:text-slate-400 text-xs shadow-inner focus:shadow-none"
                 />
               </div>
 
               {/* 4. Lọc Thời Gian */}
               <div className="relative group">
                 <HiOutlineClock
-                  className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
-                  size={16}
+                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-indigo-500 group-focus-within:scale-110 transition-transform duration-200"
+                  size={18}
                 />
                 <select
                   value={maxDuration}
@@ -176,7 +176,7 @@ const ExamList = () => {
                     setMaxDuration(e.target.value);
                     jump(1);
                   }}
-                  className="w-full pl-9 pr-8 py-2 bg-white border border-slate-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all font-semibold text-slate-600 text-xs appearance-none cursor-pointer"
+                  className="w-full pl-10 pr-9 py-2.5 bg-slate-50 hover:bg-white border border-slate-200 rounded-2xl outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 focus:bg-white transition-all font-semibold text-slate-700 text-xs appearance-none cursor-pointer shadow-inner focus:shadow-none"
                 >
                   <option value="">Thời gian</option>
                   <option value="5">≤ 5 phút</option>
@@ -185,9 +185,9 @@ const ExamList = () => {
                   <option value="60">≤ 60 phút</option>
                   <option value="90">≤ 90 phút</option>
                 </select>
-                <div className="absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400">
+                <div className="absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none text-slate-400 group-hover:text-indigo-500 transition-colors">
                   <svg
-                    className="w-3 h-3"
+                    className="w-3.5 h-3.5"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -195,7 +195,7 @@ const ExamList = () => {
                     <path
                       strokeLinecap="round"
                       strokeLinejoin="round"
-                      strokeWidth="2"
+                      strokeWidth="2.5"
                       d="M19 9l-7 7-7-7"
                     ></path>
                   </svg>
@@ -205,7 +205,7 @@ const ExamList = () => {
 
             {/* Nút xóa nhanh */}
             {(searchTerm || subjectSearch || authorSearch || maxDuration) && (
-              <div className="flex justify-end pt-2">
+              <div className="flex justify-end pt-1">
                 <button
                   onClick={() => {
                     setSearchTerm("");
@@ -214,10 +214,10 @@ const ExamList = () => {
                     setMaxDuration("");
                     jump(1);
                   }}
-                  className="flex items-center gap-1.5 text-slate-400 hover:text-indigo-600 transition-colors duration-300"
+                  className="group flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-rose-50 text-slate-500 hover:text-rose-600 transition-all duration-200 active:scale-95"
                 >
                   <svg
-                    className="w-3.5 h-3.5"
+                    className="w-3.5 h-3.5 transition-transform duration-300 group-hover:rotate-180"
                     fill="none"
                     stroke="currentColor"
                     viewBox="0 0 24 24"
@@ -229,7 +229,7 @@ const ExamList = () => {
                       d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
                     />
                   </svg>
-                  <span className="text-[10px] font-bold uppercase tracking-widest">
+                  <span className="text-[10px] font-bold uppercase tracking-wider">
                     Reset bộ lọc
                   </span>
                 </button>

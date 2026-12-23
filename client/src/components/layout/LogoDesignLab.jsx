@@ -83,6 +83,26 @@ const LogoDesignLab = () => {
         <p className="text-xs font-black text-slate-600 uppercase tracking-[0.3em]">
           Iteration 02
         </p>
+
+        <div className="flex items-center gap-2 pl-4 border-l border-gray-100">
+          <Link
+            to="/react-learning"
+            title="React Learning"
+            className="relative flex h-3 w-3 group/dot cursor-pointer transition-transform hover:scale-125"
+          >
+            {/* Vòng tròn nháy phía ngoài */}
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+
+            {/* Chấm tròn chính - Đổi sang Indigo cho đồng bộ với mong muốn vẽ logo mới */}
+            <span className="relative inline-flex rounded-full h-3 w-3 bg-indigo-600 shadow-sm shadow-indigo-200 group-hover/dot:bg-indigo-500"></span>
+
+            {/* Một tooltip nhỏ hiện ra khi hover (tùy chọn) */}
+            <span className="absolute -top-8 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[8px] py-1 px-2 rounded opacity-0 group-hover/dot:opacity-100 transition-opacity whitespace-nowrap pointer-events-none uppercase tracking-tighter font-bold">
+              React Learning
+            </span>
+          </Link>
+        </div>
+
         <div className="relative w-24 h-24 flex items-center justify-center border border-white/10 rounded-3xl bg-white/[0.02]">
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="w-10 h-10 bg-white rounded-lg rotate-45 flex items-center justify-center shadow-lg">
